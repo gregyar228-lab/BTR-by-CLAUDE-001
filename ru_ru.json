@@ -1,0 +1,5 @@
+{
+  "entity.btrmod.btr": "БТР",
+  "item.btrmod.btr_spawn_egg": "Яйцо призыва БТР",
+  "message.btrmod.controls": "W/S - ехать, ЛКМ - выстрел, Shift - слезть"
+}

@@ -1,0 +1,5 @@
+{
+  "entity.btrmod.btr": "BTR",
+  "item.btrmod.btr_spawn_egg": "BTR Spawn Egg",
+  "message.btrmod.controls": "WASD - drive, Left Click - fire, Shift - dismount"
+}
